@@ -4,6 +4,8 @@ TaskFlow est un gestionnaire de tâches de type Kanban, avec une IA qui aide à 
 
 Projet personnel full-stack réalisé avec Angular, Spring Boot et PostgreSQL.
 
+**[Essayer l'application en ligne](https://taskflow-f9qe.onrender.com)** (hébergement gratuit : la première ouverture peut prendre environ une minute)
+
 ![La page Mes projets](docs/projets.png)
 
 ![La fenêtre pour modifier une tâche](docs/tache.png)
@@ -26,7 +28,8 @@ Projet personnel full-stack réalisé avec Angular, Spring Boot et PostgreSQL.
 | Base de données | PostgreSQL 16, migrations Flyway |
 | IA | API Google Gemini |
 | Tests | JUnit et Mockito, Vitest |
-| Outils | Docker Compose, Swagger, Git |
+| Déploiement | Docker, Render, Neon |
+| Outils | Docker Compose, GitHub Actions, Swagger, Git |
 
 ## Architecture
 
@@ -50,7 +53,7 @@ flowchart LR
 Il faut Java 21, Node.js, npm et Docker.
 
 ```bash
-git clone https://github.com/5pykj46mdn-wq/taskflow.git
+git clone https://github.com/balkisbarhoumi/taskflow.git
 cd taskflow
 ```
 
@@ -87,11 +90,7 @@ L'application est sur http://localhost:4200 et la documentation de l'API sur htt
 |---|---|---|
 | `GEMINI_API_KEY` | Active les propositions de l'IA | Non |
 | `JWT_SECRET` | Signe les jetons de connexion | Oui en production |
-
-## Prochaines étapes
-
-- Intégration continue avec GitHub Actions
-- Déploiement sur AWS
+| `DB_URL`, `DB_USERNAME`, `DB_PASSWORD` | Connexion à la base PostgreSQL | Oui en production |
 
 ## Autrice
 
